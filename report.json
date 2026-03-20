@@ -1,38 +1,302 @@
 {
-  "report_time": "2026-03-20 14:37:18",
-  "system": {
-    "os": "Windows",
-    "os_version": "10.0.22631",
+  "report_time": "2026-03-20T14:57:42.266681",
+  "system_info": {
+    "system": "Windows",
+    "node": "CHCSWS-8CC5470XJQ",
+    "release": "11",
+    "version": "10.0.22631",
     "machine": "AMD64",
-    "python_version": "3.14.3",
-    "boot_time": "2026-03-18 14:48:20"
+    "processor": "Intel64 Family 6 Model 191 Stepping 5, GenuineIntel",
+    "python_version": "3.14.3"
   },
   "cpu": {
-    "physical_cores": 4,
-    "logical_cores": 8,
-    "usage_percent": 0.8
+    "brand": "13th Gen Intel(R) Core(TM) i3-13100T",
+    "architecture": "AMD64",
+    "bits": 64,
+    "cores": {
+      "physical": 4,
+      "logical": 8
+    },
+    "frequency": {
+      "current_mhz": 2500.0,
+      "max_mhz": 2500.0
+    },
+    "usage_percent": 6.8,
+    "temperature_celsius": null,
+    "cache_kb": {
+      "L2": 5242880,
+      "L3": 12582912
+    },
+    "per_core_usage": [
+      6.2,
+      0.0,
+      0.0,
+      7.8,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "load_average": [
+      0.0,
+      0.0,
+      0.0
+    ]
   },
   "memory": {
-    "total": 16833314816,
-    "used": 13695131648,
-    "available": 3138183168,
-    "percent": 81.4
+    "ram": {
+      "total_gb": 15.68,
+      "available_gb": 3.39,
+      "used_gb": 12.28,
+      "usage_percent": 78.4,
+      "details": {
+        "total": 15.68,
+        "available": 3.39,
+        "used": 12.28,
+        "free": 3.39,
+        "active": null,
+        "inactive": null,
+        "buffers": null,
+        "cached": null,
+        "shared": null,
+        "slab": null
+      }
+    },
+    "swap": {
+      "total_gb": 8.05,
+      "used_gb": 1.17,
+      "free_gb": 6.88,
+      "usage_percent": 14.6
+    }
   },
-  "disk": [
-    {
+  "disk": {
+    "partitions": [
+      {
+        "device": "C:\\",
+        "mountpoint": "C:\\",
+        "fstype": "NTFS",
+        "opts": "rw,fixed",
+        "total_gb": 446.52,
+        "used_gb": 115.72,
+        "free_gb": 330.8,
+        "usage_percent": 25.9
+      }
+    ],
+    "io": {
+      "read_count": 1900798,
+      "write_count": 6032810,
+      "read_bytes_gb": 96.68,
+      "write_bytes_gb": 163.17,
+      "read_time_ms": 950,
+      "write_time_ms": 2806
+    },
+    "system_disk": {
       "device": "C:\\",
       "mountpoint": "C:\\",
-      "fstype": "NTFS",
-      "total": 479446691840,
-      "used": 121337327616,
-      "free": 358109364224,
-      "percent": 25.3
+      "total_gb": 446.52,
+      "used_gb": 115.72,
+      "free_gb": 330.8,
+      "usage_percent": 25.9
     }
-  ],
+  },
+  "gpu": {
+    "count": 1,
+    "gpus": [],
+    "basic_info": [
+      {
+        "name": "Intel(R) UHD Graphics 730",
+        "source": "wmic"
+      }
+    ]
+  },
   "network": {
-    "bytes_sent": 803508669,
-    "bytes_recv": 11741466615,
-    "packets_sent": 2390561,
-    "packets_recv": 9777496
+    "hostname": "CHCSWS-8CC5470XJQ",
+    "total_io": {
+      "bytes_sent_gb": 0.8025,
+      "bytes_recv_gb": 12.208,
+      "packets_sent": 2612811,
+      "packets_recv": 10761934,
+      "errors_in": 0,
+      "errors_out": 52,
+      "drops_in": 0,
+      "drops_out": 0
+    },
+    "interfaces": [
+      {
+        "name": "以太网 3",
+        "is_up": false,
+        "speed_mbps": 0,
+        "mtu": 1500,
+        "addresses": [
+          {
+            "family": "MAC",
+            "address": "F0-4E-A4-28-7A-CF",
+            "netmask": null,
+            "broadcast": null
+          },
+          {
+            "family": "IPv4",
+            "address": "169.254.149.207",
+            "netmask": "255.255.0.0",
+            "broadcast": null
+          },
+          {
+            "family": "IPv6",
+            "address": "fe80::bcf3:531c:9e71:a6a7",
+            "netmask": null,
+            "broadcast": null
+          }
+        ],
+        "io": {
+          "bytes_sent_gb": 0.0,
+          "bytes_recv_gb": 0.0,
+          "packets_sent": 0,
+          "packets_recv": 0,
+          "errors_in": 0,
+          "errors_out": 0,
+          "drops_in": 0,
+          "drops_out": 0
+        }
+      },
+      {
+        "name": "本地连接* 11",
+        "is_up": false,
+        "speed_mbps": 0,
+        "mtu": 1500,
+        "addresses": [
+          {
+            "family": "MAC",
+            "address": "52-2E-91-47-7E-1E",
+            "netmask": null,
+            "broadcast": null
+          },
+          {
+            "family": "IPv4",
+            "address": "169.254.83.37",
+            "netmask": "255.255.0.0",
+            "broadcast": null
+          },
+          {
+            "family": "IPv6",
+            "address": "fe80::5f22:26af:e5a6:c1b0",
+            "netmask": null,
+            "broadcast": null
+          }
+        ],
+        "io": {
+          "bytes_sent_gb": 0.0,
+          "bytes_recv_gb": 0.0,
+          "packets_sent": 0,
+          "packets_recv": 0,
+          "errors_in": 0,
+          "errors_out": 0,
+          "drops_in": 0,
+          "drops_out": 0
+        }
+      },
+      {
+        "name": "本地连接* 12",
+        "is_up": false,
+        "speed_mbps": 0,
+        "mtu": 1500,
+        "addresses": [
+          {
+            "family": "MAC",
+            "address": "56-2E-91-47-7E-1E",
+            "netmask": null,
+            "broadcast": null
+          },
+          {
+            "family": "IPv4",
+            "address": "169.254.155.6",
+            "netmask": "255.255.0.0",
+            "broadcast": null
+          },
+          {
+            "family": "IPv6",
+            "address": "fe80::a572:10a2:2e27:5864",
+            "netmask": null,
+            "broadcast": null
+          }
+        ],
+        "io": {
+          "bytes_sent_gb": 0.0,
+          "bytes_recv_gb": 0.0,
+          "packets_sent": 0,
+          "packets_recv": 0,
+          "errors_in": 0,
+          "errors_out": 0,
+          "drops_in": 0,
+          "drops_out": 0
+        }
+      },
+      {
+        "name": "WLAN 2",
+        "is_up": true,
+        "speed_mbps": 1201,
+        "mtu": 1500,
+        "addresses": [
+          {
+            "family": "MAC",
+            "address": "50-2E-91-47-7E-1E",
+            "netmask": null,
+            "broadcast": null
+          },
+          {
+            "family": "IPv4",
+            "address": "192.168.60.118",
+            "netmask": "255.255.255.0",
+            "broadcast": null
+          },
+          {
+            "family": "IPv6",
+            "address": "fe80::b93e:2313:fb6d:8874",
+            "netmask": null,
+            "broadcast": null
+          }
+        ],
+        "io": {
+          "bytes_sent_gb": 0.8025,
+          "bytes_recv_gb": 12.208,
+          "packets_sent": 2612811,
+          "packets_recv": 10761934,
+          "errors_in": 0,
+          "errors_out": 52,
+          "drops_in": 0,
+          "drops_out": 0
+        }
+      },
+      {
+        "name": "Loopback Pseudo-Interface 1",
+        "is_up": true,
+        "speed_mbps": 1073,
+        "mtu": 1500,
+        "addresses": [
+          {
+            "family": "IPv4",
+            "address": "127.0.0.1",
+            "netmask": "255.0.0.0",
+            "broadcast": null
+          },
+          {
+            "family": "IPv6",
+            "address": "::1",
+            "netmask": null,
+            "broadcast": null
+          }
+        ],
+        "io": {
+          "bytes_sent_gb": 0.0,
+          "bytes_recv_gb": 0.0,
+          "packets_sent": 0,
+          "packets_recv": 0,
+          "errors_in": 0,
+          "errors_out": 0,
+          "drops_in": 0,
+          "drops_out": 0
+        }
+      }
+    ],
+    "active_interfaces_count": 2
   }
 }
